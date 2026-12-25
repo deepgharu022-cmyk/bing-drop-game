@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Star Catcher</title>
+  <style>
+    body { margin: 0; padding: 16px; background: #0b1026; color: #fff;
+           font-family: system-ui, sans-serif; text-align: center; }
+    canvas { background: #151c3f; border-radius: 8px; max-width: 100%; touch-action: none; }
+    button, input { font-size: 16px; padding: 8px 12px; border-radius: 6px; border: 0; }
+    ol { display: inline-block; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Star Catcher</h1>
+  <p>Catch the yellow stars and avoid the red bombs. Use arrow keys, mouse or touch.</p>
+  <canvas id="game" width="400" height="500"></canvas>
+  <p><button id="start">Start game</button></p>
+
+  <form id="save" hidden>
+    <input id="name" maxlength="15" placeholder="Your name" required>
+    <button>Save score</button>
+  </form>
+  <p id="message"></p>
+
+  <h2>Leaderboard</h2>
+  <ol id="scores"></ol>
+
+  <script src="game.js"></script>
+</body>
+</html>
